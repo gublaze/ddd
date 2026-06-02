@@ -1,0 +1,60 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:name.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="name.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Icon="/Assets/Icon.ico"
+        Title="ООО Обувь - Авторизация"
+       WindowStartupLocation="CenterOwner"
+       MinHeight="450"
+       MinWidth="600"
+       FontFamily="Times New Roman">
+
+       <StackPanel Height="450" Width="600">
+        <Image
+        Source="avares://name/Assets/Icon.JPG"
+        Height="100"
+        Width="100"
+        HorizontalAlignment="Center"/>
+
+        <TextBlock
+        Text="Авторизация"
+        FontWeight="Bold"
+        FontSize="25"
+        HorizontalAlignment="Center"
+        Margin="0,10,0,0"/>
+
+        <TextBox 
+        Watermark="введите логин"
+        HorizontalAlignment="Center"
+        Margin="0,10,0,0"/>
+
+        <TextBox 
+        Watermark="введите пароль"
+        HorizontalAlignment="Center"
+        Margin="0,10,0,0"/>
+
+        <Button 
+        Content="выйти"
+        Name="ExitButton"
+        HorizontalAlignment="Left"
+        Background="Red"/>
+
+        <Button 
+        Content="войти как гость"
+        Name="GuestButton"
+        HorizontalAlignment="Left"
+        Background="Red"/>
+
+
+
+
+        </StackPanel>
+
+
+    
+
+</Window>
